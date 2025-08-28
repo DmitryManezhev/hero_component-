@@ -1,0 +1,46 @@
+#glavniy_block .row-reverce {
+
+    flex-direction: row-reverse;
+}
+
+#glavniy_block .text-main {
+
+
+}
+
+#glavniy_block .hero__description {
+
+
+}
+#glavniy_block .center-buttons {
+display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+margin-bottom: 1rem;
+}
+
+#glavniy_block .hero_subttitle {
+    color: var(--text-color);
+    font-family: "IBM Plex Sans";
+    font-size: 1.5rem;
+    font-style: normal;
+    font-weight: 600;
+padding-left: 2rem;
+padding-right: 2rem;
+}
+
+#glavniy_block .hero__text-text-main {
+    color: var(--text-color);
+    font-family: "IBM Plex Sans";
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+padding-left: 2rem;
+padding-right: 2rem;
+}
+
+#glavniy_block .hero__image {
+
+	padding: 0 0 1rem 0;}
